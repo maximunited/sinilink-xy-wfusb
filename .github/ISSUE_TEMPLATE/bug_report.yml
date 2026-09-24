@@ -1,0 +1,21 @@
+name: Bug report
+description: Something broken in firmware or docs
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: expect
+    attributes:
+      label: Expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: ESPHome / device
+      placeholder: "usb-switch-1, ESPHome 2026.x"

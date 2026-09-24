@@ -1,0 +1,20 @@
+# sinilink-xy-wfusb
+
+ESPHome firmware for Sinilink XY-WFUSB USB power switches.
+
+## Layout
+
+- `esphome/` — device YAML + `packages/usb_switch.yaml`
+- `docs/` — architecture / troubleshooting
+
+## Constraints
+
+- Board: `esp8285`
+- Secrets stay out of git
+- Keep house IPs/MACs in docs; DHCP may move
+- Mirror deploy to hassvm `/home/maxim/docker/esphome/` when flashing from dashboard
+
+## Changes
+
+- Run `esphome config` / CI before pushing YAML edits
+- Firmware changes usually need OTA or USB reflash of both units if package shared
