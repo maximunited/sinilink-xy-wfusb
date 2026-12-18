@@ -7,6 +7,9 @@ updates:
       day: monday
       time: "09:00"
       timezone: UTC
+    groups:
+      github-actions:
+        patterns: ["*"]
   - package-ecosystem: pip
     directory: /
     schedule:
@@ -14,3 +17,6 @@ updates:
       day: monday
       time: "09:00"
       timezone: UTC
+    groups:
+      python-dependencies:
+        patterns: ["*"]
